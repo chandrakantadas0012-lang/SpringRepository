@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Copy Project &apos;BootMVCProj03-DataRendering&apos;" description="Copy Project &apos;BootMVCProj03-DataRendering&apos;" destination="E:/Eclipse" element="/BootMVCProj03-DataRendering" flags="7" id="org.eclipse.ltk.core.refactoring.copyproject.resource" name="BootMVCProj04-RequestPath" stamp="1755700044314"/>&#x0A;<refactoring comment="Copy Project &apos;BootMVCProj05-FormDataBinding&apos;" description="Copy Project &apos;BootMVCProj05-FormDataBinding&apos;" destination="E:/Eclipse" element="/BootMVCProj05-FormDataBinding" flags="7" id="org.eclipse.ltk.core.refactoring.copyproject.resource" name="BootMVCProj05-FormDataBinding-SpringMVCTags" stamp="1755977090363"/>
+</session>

@@ -1,0 +1,37 @@
+package com.nt.entity;
+
+
+import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+import lombok.NonNull;
+import lombok.RequiredArgsConstructor;
+
+@Entity
+@Table(name="JPA_ACTOR_TAB")
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+@RequiredArgsConstructor
+public class Actor {
+	@Id
+//	@GeneratedValue(strategy = GenerationType.AUTO)
+	@Column(name="ACTOR_ID")
+	private Integer aid;
+	@NonNull
+	@Column(name="ACTOR_NAME",length = 30)
+	private String aname;
+	@NonNull
+	@Column(name="ACTOR_ADDRS",length = 30)
+	private String addrs;
+	@NonNull
+	@Column(name="ACTOR_CATEGORY",length = 30)
+	private String category;
+	@NonNull
+	@Column(name="ACTOR_FEE")
+	private Double fee;
+}

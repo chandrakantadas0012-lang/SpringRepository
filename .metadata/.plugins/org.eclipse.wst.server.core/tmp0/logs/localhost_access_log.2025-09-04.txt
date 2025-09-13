@@ -1,0 +1,17 @@
+127.0.0.1 - - [04/Sep/2025:00:47:07 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [04/Sep/2025:00:47:08 +0530] "GET /BootMVCProj13-MiniProject-I18n/ HTTP/1.1" 200 493
+0:0:0:0:0:0:0:1 - - [04/Sep/2025:00:47:38 +0530] "GET /BootMVCProj13-MiniProject-I18n/?lang=hi_IN HTTP/1.1" 200 642
+0:0:0:0:0:0:0:1 - - [04/Sep/2025:00:47:40 +0530] "GET /BootMVCProj13-MiniProject-I18n/report HTTP/1.1" 200 5884
+0:0:0:0:0:0:0:1 - - [04/Sep/2025:00:47:44 +0530] "GET /BootMVCProj13-MiniProject-I18n/register HTTP/1.1" 200 996
+0:0:0:0:0:0:0:1 - - [04/Sep/2025:00:50:24 +0530] "GET /BootMVCProj13-MiniProject-I18n/register HTTP/1.1" 200 1246
+0:0:0:0:0:0:0:1 - - [04/Sep/2025:00:50:26 +0530] "GET /BootMVCProj13-MiniProject-I18n/register?lang=ko_KR HTTP/1.1" 200 1103
+0:0:0:0:0:0:0:1 - - [04/Sep/2025:00:50:28 +0530] "GET /BootMVCProj13-MiniProject-I18n/register?lang=en_US HTTP/1.1" 200 1090
+0:0:0:0:0:0:0:1 - - [04/Sep/2025:00:50:30 +0530] "GET /BootMVCProj13-MiniProject-I18n/register?lang=ko_KR HTTP/1.1" 200 1103
+0:0:0:0:0:0:0:1 - - [04/Sep/2025:00:50:44 +0530] "POST /BootMVCProj13-MiniProject-I18n/register HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [04/Sep/2025:00:50:44 +0530] "GET /BootMVCProj13-MiniProject-I18n/report HTTP/1.1" 200 5805
+0:0:0:0:0:0:0:1 - - [04/Sep/2025:00:50:51 +0530] "GET /BootMVCProj13-MiniProject-I18n/ HTTP/1.1" 200 509
+0:0:0:0:0:0:0:1 - - [04/Sep/2025:00:50:55 +0530] "GET /BootMVCProj13-MiniProject-I18n/page_report HTTP/1.1" 200 2767
+0:0:0:0:0:0:0:1 - - [04/Sep/2025:00:51:00 +0530] "GET /BootMVCProj13-MiniProject-I18n/page_report?page=1 HTTP/1.1" 200 2872
+0:0:0:0:0:0:0:1 - - [04/Sep/2025:00:51:10 +0530] "GET /BootMVCProj13-MiniProject-I18n/register HTTP/1.1" 200 1103
+0:0:0:0:0:0:0:1 - - [04/Sep/2025:00:51:15 +0530] "GET /BootMVCProj13-MiniProject-I18n/register?lang=en_US HTTP/1.1" 200 1090
+0:0:0:0:0:0:0:1 - - [04/Sep/2025:00:51:16 +0530] "GET /BootMVCProj13-MiniProject-I18n/register?lang=es_ES HTTP/1.1" 200 1125

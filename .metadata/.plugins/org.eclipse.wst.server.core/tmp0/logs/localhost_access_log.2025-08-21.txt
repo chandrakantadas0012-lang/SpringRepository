@@ -1,0 +1,7 @@
+127.0.0.1 - - [21/Aug/2025:10:55:06 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [21/Aug/2025:10:55:07 +0530] "GET /BootMVCProj04-RequestPath/ HTTP/1.1" 404 781
+0:0:0:0:0:0:0:1 - - [21/Aug/2025:10:55:08 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+127.0.0.1 - - [21/Aug/2025:10:59:07 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [21/Aug/2025:10:59:08 +0530] "GET /BootMVCProj04-RequestPath/ HTTP/1.1" 404 275
+0:0:0:0:0:0:0:1 - - [21/Aug/2025:10:59:33 +0530] "GET /BootMVCProj04-RequestPath/wish/report1 HTTP/1.1" 200 70
+0:0:0:0:0:0:0:1 - - [21/Aug/2025:10:59:43 +0530] "GET /BootMVCProj04-RequestPath/test/report1 HTTP/1.1" 200 70

@@ -1,0 +1,4 @@
+127.0.0.1 - - [12/Sep/2025:19:35:04 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [12/Sep/2025:19:35:05 +0530] "GET /BootRestProj01-FirstRestAPI/ HTTP/1.1" 404 275
+0:0:0:0:0:0:0:1 - - [12/Sep/2025:19:35:05 +0530] "GET /favicon.ico HTTP/1.1" 404 762
+0:0:0:0:0:0:0:1 - - [12/Sep/2025:19:35:15 +0530] "GET /BootRestProj01-FirstRestAPI/season-api/display HTTP/1.1" 200 12

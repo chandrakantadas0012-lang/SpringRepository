@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;BootJPAProj10-CallingOraclePL-SQLProcedure&apos; to &apos;BootJPAProj10-InvokingOraclePL-SQLProcedure&apos;" description="Rename resource &apos;BootJPAProj10-CallingOraclePL-SQLProcedure&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/BootJPAProj10-CallingOraclePL-SQLProcedure" name="BootJPAProj10-InvokingOraclePL-SQLProcedure" stamp="1752508074111" updateReferences="true"/>
+</session>

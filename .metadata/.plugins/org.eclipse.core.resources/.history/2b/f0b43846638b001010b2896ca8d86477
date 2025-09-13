@@ -1,0 +1,39 @@
+<html xmlns="http://www.thymeleaf.org">
+
+<h1 style="color:red;text-align:center">Actor Registration page</h1>
+
+<form th:action="@{/actor-api/edit}" method="post" th:object="${actor}">
+  <table  bgcolor="cyan" align="center">
+    <tr>
+      <th>Actor ID::</th>
+      <th><input type="text" th:field="*{aid}" readonly="true"/></th>
+    </tr>
+    
+    <tr>
+      <th>Actor Name::</th>
+      <th><input type="text" th:field="*{aname}"/></th>
+    </tr>
+    
+    <tr>
+      <th>Actor Address::</th>
+      <th><input type="text" th:field="*{addrs}"/></th>
+    </tr>
+    
+    <tr>
+      <th>Actor Category::</th>
+      <th><input type="text" th:field="*{category}"/></th>
+    </tr>
+    
+    <tr>
+      <th>Actor Fee::</th>
+      <th><input type="text" th:field="*{fee}"/></th>
+    </tr>
+    
+    <tr>
+      <th><input type="submit" value="edit actor"> </th>
+      <th><input type="reset" value="cancel"> </th>
+    </tr>
+    
+  </table>
+</form>
+</html>

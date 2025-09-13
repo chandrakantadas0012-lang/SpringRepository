@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;BootJPAProj13-ManyToManyAssociation&apos; to &apos;BootJPAProj15-ManyToManyAssociation&apos;" description="Rename resource &apos;BootJPAProj13-ManyToManyAssociation&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/BootJPAProj13-ManyToManyAssociation" name="BootJPAProj15-ManyToManyAssociation" stamp="1754046318724" updateReferences="true"/>
+</session>

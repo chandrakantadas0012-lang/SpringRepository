@@ -1,0 +1,388 @@
+
+Aug 07, 2025 08:28:28.05 NEW SESSION
+Aug 07, 2025 08:28:28.07 [29044:23356:0807/082828.054:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:28:28.07 [29044:23356:0807/082828.055:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:28:28.08 [29044:23356:0807/082828.055:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:28:28.15 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+Aug 07, 2025 08:28:28.15 I0000 00:00:1754535508.154781   10516 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+Aug 07, 2025 08:28:28.82 Created TensorFlow Lite XNNPACK delegate for CPU.
+Aug 07, 2025 08:28:28.85 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Aug 07, 2025 08:28:50.64 [29044:23356:0807/082850.645:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:28:50.81 [29044:23356:0807/082850.810:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:34:39.65 [18340:1740:0807/083439.651:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:34:39.65 [18340:1740:0807/083439.652:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:34:39.65 [18340:1740:0807/083439.652:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:34:39.65 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+Aug 07, 2025 08:34:39.66 I0000 00:00:1754535879.659951   14708 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+Aug 07, 2025 08:34:39.90 Created TensorFlow Lite XNNPACK delegate for CPU.
+Aug 07, 2025 08:34:39.90 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Aug 07, 2025 08:35:00.05 [18340:1740:0807/083500.055:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:35:06.59 [18340:1740:0807/083506.594:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:35:07.46 [18340:1740:0807/083507.469:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:35:49.60 [18340:1740:0807/083549.598:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:35:51.16 [18340:1740:0807/083551.169:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:36:00.21 [18340:1740:0807/083600.215:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:37:16.89 [18340:1740:0807/083716.891:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:37:39.84 [18340:1740:0807/083739.840:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:37:42.18 [18340:1740:0807/083742.189:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:40:52.90 [18340:1740:0807/084052.900:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:41:06.81 [18340:1740:0807/084106.816:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:41:35.25 [18340:1740:0807/084135.254:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:47:24.12 [18340:1740:0807/084724.126:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:47:24.20 [18340:24240:0807/084724.198:ERROR:components\device_event_log\device_event_log_impl.cc:198] [08:47:24.132] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Aug 07, 2025 08:48:22.39 [18340:1740:0807/084822.391:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:49:28.03 [18340:1740:0807/084928.036:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:50:17.50 [18340:1740:0807/085017.500:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:50:45.91 [18340:1740:0807/085045.910:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:51:29.70 [18340:1740:0807/085129.704:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 08:53:23.63 [18340:1740:0807/085323.631:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 09:13:04.23 [18340:1740:0807/091304.236:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 07, 2025 09:53:49.04 [18340:1740:0807/095349.047:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 13, 2025 11:01:54.33 [18340:1740:0813/110154.336:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 13, 2025 11:01:54.42 [18340:1740:0813/110154.419:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 13, 2025 11:01:54.42 [18340:1740:0813/110154.421:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 13, 2025 11:03:56.97 [18340:1740:0813/110356.973:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 13, 2025 11:03:56.98 [18340:1740:0813/110356.986:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 13, 2025 11:03:56.99 [18340:1740:0813/110356.987:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 13, 2025 11:45:42.99 [18340:1740:0813/114542.994:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 13, 2025 11:45:43.21 [18340:1740:0813/114543.213:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 13, 2025 11:45:43.22 [18340:1740:0813/114543.223:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 13, 2025 19:05:54.93 [18340:1740:0813/190554.933:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 13, 2025 19:05:54.93 [18340:1740:0813/190554.933:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 13, 2025 19:05:54.93 [18340:1740:0813/190554.934:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 13, 2025 19:05:54.95 [18340:24240:0813/190554.949:ERROR:components\signin\internal\identity_manager\account_info_fetcher.cc:62] OnGetTokenFailure: Connection failed (-106).
+Aug 13, 2025 19:05:54.95 [18340:24240:0813/190554.952:ERROR:components\signin\internal\identity_manager\account_info_fetcher.cc:62] OnGetTokenFailure: Connection failed (-106).
+Aug 13, 2025 19:05:58.99 [18340:24240:0813/190558.996:ERROR:components\device_event_log\device_event_log_impl.cc:198] [19:05:58.997] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+
+Aug 20, 2025 20:39:40.37 NEW SESSION
+Aug 20, 2025 20:39:40.38 [6208:10068:0820/203940.369:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 20, 2025 20:39:40.50 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+Aug 20, 2025 20:39:40.50 I0000 00:00:1755702580.502297   13748 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+Aug 20, 2025 20:39:41.19 Created TensorFlow Lite XNNPACK delegate for CPU.
+Aug 20, 2025 20:39:41.22 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Aug 20, 2025 20:40:01.35 [6208:10068:0820/204001.351:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 20, 2025 20:40:08.39 [6208:25724:0820/204008.397:ERROR:components\signin\internal\identity_manager\account_info_fetcher.cc:62] OnGetTokenFailure: Connection failed (-106).
+Aug 20, 2025 20:40:08.96 [6208:25724:0820/204008.967:ERROR:components\signin\internal\identity_manager\account_info_fetcher.cc:62] OnGetTokenFailure: Connection failed (-106).
+Aug 20, 2025 20:40:54.05 [6208:10068:0820/204054.053:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 20, 2025 20:42:52.40 [6208:10068:0820/204252.408:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 20, 2025 21:03:19.31 [6208:10068:0820/210319.315:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 20, 2025 21:24:15.55 [6208:10068:0820/212415.548:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 20, 2025 22:02:19.13 [6208:10068:0820/220219.134:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 20, 2025 22:19:28.70 [6208:10068:0820/221928.708:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Aug 20, 2025 22:48:53.76 [6208:10068:0820/224853.762:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -106
+Aug 20, 2025 22:53:55.36 [6208:25724:0820/225355.367:ERROR:components\device_event_log\device_event_log_impl.cc:198] [22:53:55.367] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Aug 20, 2025 23:02:43.75 [6208:10068:0820/230243.754:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 20, 2025 23:36:50.97 [6208:10068:0820/233650.968:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 20, 2025 23:44:35.99 [6208:10068:0820/234435.997:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Aug 20, 2025 23:46:31.62 [6208:10068:0820/234631.625:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Aug 20, 2025 23:55:30.14 [6208:10068:0820/235530.141:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 20, 2025 23:55:50.94 [6208:10068:0820/235550.941:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 20, 2025 23:58:05.56 [6208:10068:0820/235805.563:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 20, 2025 23:58:53.56 [6208:10068:0820/235853.565:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 21, 2025 24:00:32.82 [6208:10068:0821/000032.825:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 21, 2025 24:01:20.95 [6208:10068:0821/000120.952:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 21, 2025 24:01:59.03 [6208:10068:0821/000159.032:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 21, 2025 24:02:01.93 [6208:25724:0821/000201.931:ERROR:components\device_event_log\device_event_log_impl.cc:198] [00:02:01.884] USB: usb_service_win.cc:73 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 23}) failed: Element not found. (0x490)
+Aug 21, 2025 24:02:01.98 [6208:25724:0821/000201.931:ERROR:components\device_event_log\device_event_log_impl.cc:198] [00:02:01.915] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: No more data is available. (0x103)
+Aug 21, 2025 24:03:55.25 [6208:10068:0821/000355.258:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 21, 2025 24:09:36.73 [6208:10068:0821/000936.729:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+Aug 21, 2025 24:17:50.94 [6208:10068:0821/001750.939:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 21, 2025 24:18:09.60 [6208:10068:0821/001809.600:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Aug 21, 2025 24:36:20.93 [6208:10068:0821/003620.931:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+
+Aug 21, 2025 10:55:09.83 NEW SESSION
+Aug 21, 2025 10:55:09.85 [23740:27084:0821/105509.836:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 10:55:09.85 [23740:27084:0821/105509.836:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 10:55:09.86 [23740:27084:0821/105509.836:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 10:55:09.86 [23740:27084:0821/105509.836:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 10:55:09.91 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+Aug 21, 2025 10:55:09.91 I0000 00:00:1755753909.911655   26732 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+Aug 21, 2025 10:55:11.37 Created TensorFlow Lite XNNPACK delegate for CPU.
+Aug 21, 2025 10:55:11.40 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Aug 21, 2025 10:55:31.57 [23740:27084:0821/105531.577:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 10:55:33.02 [23740:27084:0821/105533.027:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 10:55:36.21 [23740:27084:0821/105536.217:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 10:55:38.63 [23740:27084:0821/105538.636:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 10:56:12.14 [23740:27084:0821/105612.148:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 10:56:18.02 [23740:27084:0821/105618.027:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 10:56:28.00 [23740:27084:0821/105628.003:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 10:56:29.01 [23740:27084:0821/105629.014:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 10:58:04.63 [23740:27084:0821/105804.634:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 10:58:07.50 [23740:27084:0821/105807.504:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 10:58:17.75 [23740:27084:0821/105817.749:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 10:58:21.88 [23740:27084:0821/105821.882:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 11:00:54.55 [23740:27084:0821/110054.559:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 11:01:07.11 [23740:27084:0821/110107.113:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 11:01:23.56 [23740:27084:0821/110123.564:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 11:01:50.40 [23740:27084:0821/110150.404:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 11:06:31.63 [23740:27084:0821/110631.633:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 11:07:32.90 [23740:27084:0821/110732.906:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 11:07:33.05 [23740:27084:0821/110733.051:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 11:08:30.40 [23740:27084:0821/110830.401:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 11:09:32.50 [23740:27084:0821/110932.500:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 11:10:01.43 [23740:27084:0821/111001.439:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 11:10:26.99 [23740:27084:0821/111026.996:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 11:10:43.12 [23740:27084:0821/111043.125:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 11:10:48.82 [23740:27084:0821/111048.825:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 11:11:35.84 [23740:27084:0821/111135.842:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 11:12:22.76 [23740:27084:0821/111222.759:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 11:13:33.82 [23740:27084:0821/111333.822:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 11:16:18.84 [23740:27084:0821/111618.846:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 11:16:27.87 [23740:27084:0821/111627.877:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 19:47:16.52 [23740:27084:0821/194716.522:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 19:47:16.54 [23740:27084:0821/194716.540:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 19:56:20.19 [23740:27084:0821/195620.188:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 19:56:20.20 [23740:27084:0821/195620.200:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 20:56:23.96 [23740:27084:0821/205623.966:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 21, 2025 20:56:23.97 [23740:27084:0821/205623.975:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 22, 2025 08:52:31.40 [23740:27084:0822/085231.404:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 22, 2025 08:52:31.43 [23740:27084:0822/085231.436:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 22, 2025 08:53:03.36 [23740:25612:0822/085303.366:ERROR:components\signin\internal\identity_manager\account_info_fetcher.cc:62] OnGetTokenFailure: Connection failed (-106).
+Aug 22, 2025 08:53:04.12 [23740:25612:0822/085304.123:ERROR:components\signin\internal\identity_manager\account_info_fetcher.cc:62] OnGetTokenFailure: Connection failed (-106).
+Aug 22, 2025 08:54:06.26 [23740:27084:0822/085406.260:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 22, 2025 08:54:27.19 [23740:27084:0822/085427.198:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 22, 2025 08:59:56.03 [23740:27084:0822/085956.028:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 22, 2025 08:59:56.03 [23740:27084:0822/085956.036:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 22, 2025 09:01:02.92 [23740:27084:0822/090102.922:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 22, 2025 09:01:33.17 [23740:27084:0822/090133.173:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 22, 2025 09:02:19.05 [23740:27084:0822/090219.056:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 22, 2025 09:03:52.39 [23740:27084:0822/090352.390:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 22, 2025 09:07:47.82 [23740:27084:0822/090747.821:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 22, 2025 09:13:39.24 [23740:27084:0822/091339.240:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+Aug 22, 2025 09:13:43.62 [23740:25612:0822/091343.620:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 1 rejected by interface blink.mojom.WidgetHost
+Aug 22, 2025 09:15:16.10 [23740:27084:0822/091516.102:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 22, 2025 09:22:26.49 [23740:25612:0822/092226.493:ERROR:components\device_event_log\device_event_log_impl.cc:198] [09:22:26.494] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Aug 22, 2025 09:54:50.63 [23740:25612:0822/095450.630:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 5 rejected by interface blink.mojom.WidgetHost
+Aug 22, 2025 09:57:40.82 [23740:27084:0822/095740.829:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 22, 2025 10:11:32.13 [23740:27084:0822/101132.137:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 22, 2025 10:11:32.29 [23740:27084:0822/101132.293:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Aug 22, 2025 10:11:58.22 [23740:27084:0822/101158.227:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Aug 22, 2025 10:12:13.95 [23740:25612:0822/101213.956:ERROR:components\device_event_log\device_event_log_impl.cc:198] [10:12:13.957] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Aug 22, 2025 10:15:08.06 [23740:25612:0822/101508.059:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint (unset) for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:08.16 [23740:25612:0822/101508.164:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:08.30 [23740:25612:0822/101508.306:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:08.45 [23740:25612:0822/101508.452:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:08.67 [23740:25612:0822/101508.670:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:08.78 [23740:25612:0822/101508.789:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:08.93 [23740:25612:0822/101508.938:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:09.32 [23740:25612:0822/101509.324:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:09.51 [23740:25612:0822/101509.502:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:09.69 [23740:25612:0822/101509.690:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:10.27 [23740:25612:0822/101510.278:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:10.50 [23740:25612:0822/101510.500:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:10.60 [23740:25612:0822/101510.606:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:10.77 [23740:25612:0822/101510.778:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:10.90 [23740:25612:0822/101510.901:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:11.04 [23740:25612:0822/101511.033:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:11.17 [23740:25612:0822/101511.172:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:11.44 [23740:25612:0822/101511.443:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:11.71 [23740:25612:0822/101511.715:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:11.83 [23740:25612:0822/101511.830:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:12.02 [23740:25612:0822/101512.021:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:12.18 [23740:25612:0822/101512.183:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:12.76 [23740:25612:0822/101512.769:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:12.94 [23740:25612:0822/101512.941:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:14.65 [23740:25612:0822/101514.651:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:15.76 [23740:25612:0822/101515.769:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:18.07 [23740:25612:0822/101518.070:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:20.70 [23740:25612:0822/101520.707:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:20.99 [23740:25612:0822/101520.991:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:30.75 [23740:25612:0822/101530.753:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:41.49 [23740:25612:0822/101541.494:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:49.64 [23740:25612:0822/101549.645:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:15:59.05 [23740:25612:0822/101559.057:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:16:08.51 [23740:25612:0822/101608.518:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:16:17.06 [23740:25612:0822/101617.068:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:16:27.91 [23740:25612:0822/101627.914:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:16:35.59 [23740:25612:0822/101635.597:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:16:46.67 [23740:25612:0822/101646.675:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:16:54.57 [23740:25612:0822/101654.573:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:17:05.39 [23740:25612:0822/101705.397:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:17:13.85 [23740:25612:0822/101713.852:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:17:23.90 [23740:25612:0822/101723.907:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:17:33.34 [23740:25612:0822/101733.346:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:17:43.41 [23740:25612:0822/101743.410:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:17:53.80 [23740:25612:0822/101753.807:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:17:59.01 [23740:25612:0822/101759.012:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:17:59.31 [23740:25612:0822/101759.313:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:18:07.77 [23740:25612:0822/101807.773:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:18:09.60 [23740:25612:0822/101809.600:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:18:10.10 [23740:25612:0822/101810.101:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:18:13.93 [23740:25612:0822/101813.936:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 1 rejected by interface blink.mojom.WidgetHost
+Aug 22, 2025 10:20:49.71 [23740:25612:0822/102049.711:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:21:28.71 [23740:25612:0822/102128.713:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:23:39.85 [23740:25612:0822/102339.851:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:24:29.25 [23740:25612:0822/102429.250:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:26:29.86 [23740:25612:0822/102629.860:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:27:28.71 [23740:25612:0822/102728.713:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:29:19.80 [23740:25612:0822/102919.793:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:29:28.77 [23740:25612:0822/102928.772:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:32:10.27 [23740:25612:0822/103210.272:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:32:28.86 [23740:25612:0822/103228.862:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:35:28.66 [23740:25612:0822/103528.667:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:36:28.72 [23740:25612:0822/103628.724:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:36:38.10 [23740:27084:0822/103638.107:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 22, 2025 10:36:58.70 [23740:27084:0822/103658.700:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 22, 2025 10:38:28.91 [23740:25612:0822/103828.916:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:39:28.69 [23740:25612:0822/103928.697:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:41:28.80 [23740:25612:0822/104128.807:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:42:28.85 [23740:25612:0822/104228.859:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:44:28.76 [23740:25612:0822/104428.759:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:44:29.81 [23740:25612:0822/104429.810:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:45:28.68 [23740:25612:0822/104528.680:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:49:28.65 [23740:25612:0822/104928.651:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:50:28.55 [23740:25612:0822/105028.550:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:52:28.70 [23740:25612:0822/105228.709:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:52:28.86 [23740:25612:0822/105228.861:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:52:29.02 [23740:25612:0822/105229.029:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:53:28.69 [23740:25612:0822/105328.697:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:55:28.62 [23740:25612:0822/105528.627:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:56:29.22 [23740:25612:0822/105629.208:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:58:28.65 [23740:25612:0822/105828.656:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 10:59:28.70 [23740:25612:0822/105928.704:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:01:28.66 [23740:25612:0822/110128.662:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:02:28.69 [23740:25612:0822/110228.689:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:04:14.64 [23740:25612:0822/110414.640:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 0 rejected by interface blink.mojom.WidgetHost
+Aug 22, 2025 11:06:28.98 [23740:25612:0822/110628.980:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:07:29.11 [23740:25612:0822/110729.116:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:09:31.07 [23740:25612:0822/110931.070:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:10:28.77 [23740:25612:0822/111028.772:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:12:28.81 [23740:25612:0822/111228.813:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:13:28.79 [23740:25612:0822/111328.790:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:15:28.92 [23740:25612:0822/111528.922:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:16:28.83 [23740:25612:0822/111628.834:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:18:28.86 [23740:25612:0822/111828.864:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:19:28.88 [23740:25612:0822/111928.879:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:23:28.80 [23740:25612:0822/112328.805:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:23:28.94 [23740:25612:0822/112328.944:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:24:28.75 [23740:25612:0822/112428.752:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:26:28.90 [23740:25612:0822/112628.901:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:27:28.80 [23740:25612:0822/112728.804:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:29:28.81 [23740:25612:0822/112928.815:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:30:28.77 [23740:25612:0822/113028.775:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:32:28.78 [23740:25612:0822/113228.778:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:33:28.80 [23740:25612:0822/113328.804:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:35:28.83 [23740:25612:0822/113528.838:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:36:28.80 [23740:25612:0822/113628.807:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:40:29.16 [23740:25612:0822/114029.165:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:41:28.85 [23740:25612:0822/114128.853:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:43:28.80 [23740:25612:0822/114328.804:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:44:28.82 [23740:25612:0822/114428.819:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:46:28.83 [23740:25612:0822/114628.837:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:47:28.80 [23740:25612:0822/114728.804:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:49:28.86 [23740:25612:0822/114928.868:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:50:28.77 [23740:25612:0822/115028.773:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:52:28.87 [23740:25612:0822/115228.870:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:53:28.79 [23740:25612:0822/115328.790:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:57:28.92 [23740:25612:0822/115728.905:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 11:58:29.17 [23740:25612:0822/115829.173:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 12:00:29.38 [23740:25612:0822/120029.387:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 12:01:28.94 [23740:25612:0822/120128.946:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 12:03:28.88 [23740:25612:0822/120328.880:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+Aug 22, 2025 12:04:29.93 [23740:25612:0822/120429.933:ERROR:components\page_load_metrics\browser\page_load_metrics_update_dispatcher.cc:187] Invalid first_paint 1.19 s for first_contentful_paint 1.159 s
+
+Aug 23, 2025 21:14:12.08 NEW SESSION
+Aug 23, 2025 21:14:12.10 [15636:13252:0823/211412.085:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 23, 2025 21:14:12.17 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+Aug 23, 2025 21:14:12.17 I0000 00:00:1755963852.174053    2212 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+Aug 23, 2025 21:14:12.79 Created TensorFlow Lite XNNPACK delegate for CPU.
+Aug 23, 2025 21:14:12.81 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Aug 23, 2025 21:14:39.37 [15636:13252:0823/211439.374:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 23, 2025 21:15:37.37 [15636:13252:0823/211537.375:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 23, 2025 21:17:11.51 [15636:13252:0823/211711.510:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 23, 2025 21:27:59.60 [15636:13252:0823/212759.601:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 23, 2025 21:45:38.53 [15636:21244:0823/214538.528:ERROR:components\device_event_log\device_event_log_impl.cc:198] [21:45:38.529] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Aug 23, 2025 21:45:38.91 [15636:13252:0823/214538.911:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 23, 2025 23:01:36.61 [15636:13252:0823/230136.607:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 23, 2025 23:15:54.77 [15636:13252:0823/231554.768:ERROR:google_apis\gcm\engine\connection_handler_impl.cc:477] Timed out waiting for GCM Protocol buffer.
+Aug 23, 2025 23:15:54.77 [15636:13252:0823/231554.770:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -7
+Aug 23, 2025 23:29:06.56 [15636:13252:0823/232906.563:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 23, 2025 23:32:09.18 [15636:13252:0823/233209.184:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 23, 2025 23:38:37.86 [15636:21244:0823/233837.867:ERROR:components\device_event_log\device_event_log_impl.cc:198] [23:38:37.784] USB: usb_service_win.cc:73 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 23}) failed: Element not found. (0x490)
+Aug 23, 2025 23:38:37.90 [15636:21244:0823/233837.899:ERROR:components\device_event_log\device_event_log_impl.cc:198] [23:38:37.863] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: No more data is available. (0x103)
+Aug 23, 2025 23:54:06.60 [15636:13252:0823/235406.605:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 24, 2025 24:01:03.50 [15636:13252:0824/000103.502:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Aug 24, 2025 24:01:05.45 [15636:21244:0824/000105.453:ERROR:components\device_event_log\device_event_log_impl.cc:198] [00:01:05.454] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Aug 24, 2025 24:01:06.05 [15636:21244:0824/000106.056:ERROR:components\device_event_log\device_event_log_impl.cc:198] [00:01:06.056] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Aug 24, 2025 24:01:20.82 [15636:21244:0824/000120.821:ERROR:components\device_event_log\device_event_log_impl.cc:198] [00:01:20.819] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Aug 24, 2025 24:16:01.51 [15636:21244:0824/001601.518:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 0 rejected by interface blink.mojom.WidgetHost
+Aug 24, 2025 24:26:36.60 [15636:13252:0824/002636.599:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 24, 2025 24:27:26.54 [15636:13252:0824/002726.547:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 24, 2025 24:27:31.95 [15636:21244:0824/002731.959:ERROR:components\device_event_log\device_event_log_impl.cc:198] [00:27:31.214] USB: usb_service_win.cc:73 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 23}) failed: Element not found. (0x490)
+Aug 24, 2025 24:27:31.97 [15636:21244:0824/002731.959:ERROR:components\device_event_log\device_event_log_impl.cc:198] [00:27:31.946] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: No more data is available. (0x103)
+
+Aug 24, 2025 09:55:10.66 NEW SESSION
+Aug 24, 2025 09:55:10.69 [6192:9872:0824/095510.663:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 24, 2025 09:55:10.87 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+Aug 24, 2025 09:55:10.87 I0000 00:00:1756009510.875112   12608 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+Aug 24, 2025 09:55:11.63 Created TensorFlow Lite XNNPACK delegate for CPU.
+Aug 24, 2025 09:55:11.65 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Aug 24, 2025 09:55:38.43 [6192:9872:0824/095538.431:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 24, 2025 09:56:24.87 [6192:9872:0824/095624.876:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 24, 2025 09:58:22.12 [6192:9872:0824/095822.121:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 24, 2025 10:02:16.17 [6192:9872:0824/100216.168:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 24, 2025 10:08:51.62 [6192:9872:0824/100851.620:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 24, 2025 10:17:01.09 [6192:9872:0824/101701.097:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 24, 2025 10:24:19.48 [6192:9872:0824/102419.481:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 24, 2025 10:24:19.62 [6192:9872:0824/102419.624:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Aug 24, 2025 18:56:09.31 [6192:7456:0824/185609.314:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 18:56:10.85 [6192:376:0824/185610.850:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 18:56:13.11 [6192:10108:0824/185613.110:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 18:56:17.20 [6192:376:0824/185617.200:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 18:56:37.03 [6192:3516:0824/185637.035:ERROR:components\device_event_log\device_event_log_impl.cc:198] [18:56:37.035] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Aug 24, 2025 18:56:38.31 [6192:376:0824/185638.317:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 18:56:40.82 [6192:376:0824/185640.826:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 18:56:44.58 [6192:376:0824/185644.581:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 18:56:50.22 [6192:376:0824/185650.218:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 18:56:58.67 [6192:376:0824/185658.668:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 18:57:19.77 [6192:376:0824/185719.775:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 18:58:12.51 [6192:376:0824/185812.515:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 18:59:31.63 [6192:376:0824/185931.635:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 19:01:30.30 [6192:376:0824/190130.303:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 19:04:28.29 [6192:376:0824/190428.292:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 19:41:00.96 [6192:9872:0824/194100.960:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 24, 2025 19:46:19.79 [6192:9872:0824/194619.773:ERROR:google_apis\gcm\engine\connection_handler_impl.cc:477] Timed out waiting for GCM Protocol buffer.
+Aug 24, 2025 19:46:19.79 [6192:9872:0824/194619.775:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -7
+Aug 24, 2025 20:49:30.96 [6192:9872:0824/204930.957:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 24, 2025 21:05:24.43 [6192:9872:0824/210524.432:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Aug 24, 2025 21:36:29.51 [6192:9872:0824/213629.516:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Aug 24, 2025 21:36:48.44 [6192:3516:0824/213648.447:ERROR:components\device_event_log\device_event_log_impl.cc:198] [21:36:48.448] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Aug 24, 2025 22:29:27.65 [6192:3516:0824/222927.651:ERROR:components\device_event_log\device_event_log_impl.cc:198] [22:29:27.654] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Aug 24, 2025 22:49:39.64 [6192:3516:0824/224939.640:ERROR:components\device_event_log\device_event_log_impl.cc:198] [22:49:39.641] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Aug 24, 2025 23:06:08.81 [6192:17048:0824/230608.806:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 23:06:10.33 [6192:376:0824/230610.330:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 23:06:12.59 [6192:376:0824/230612.592:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 23:06:27.29 [6192:3516:0824/230627.290:ERROR:components\device_event_log\device_event_log_impl.cc:198] [23:06:27.292] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Aug 24, 2025 23:06:32.30 [6192:376:0824/230632.307:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 23:06:33.82 [6192:376:0824/230633.820:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 23:06:37.59 [6192:376:0824/230637.590:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 23:06:46.98 [6192:376:0824/230646.982:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 23:07:01.05 [6192:376:0824/230701.057:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 23:07:36.23 [6192:376:0824/230736.231:ERROR:components\sync\engine\get_updates_processor.cc:267] PostClientToServerMessage() failed during GetUpdates with error Network error (ERR_INTERNET_DISCONNECTED)
+Aug 24, 2025 23:07:52.27 [6192:9872:0824/230752.276:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 24, 2025 23:08:13.25 [6192:9872:0824/230813.258:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 24, 2025 23:09:08.19 [6192:9872:0824/230908.199:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 24, 2025 23:11:01.28 [6192:9872:0824/231101.271:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 24, 2025 23:14:42.40 [6192:9872:0824/231442.389:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 24, 2025 23:19:30.93 [6192:9872:0824/231930.931:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 24, 2025 23:25:58.11 [6192:9872:0824/232558.108:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -7
+Aug 24, 2025 23:25:58.14 [6192:9872:0824/232558.143:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 24, 2025 23:26:00.41 [6192:3516:0824/232600.416:ERROR:components\device_event_log\device_event_log_impl.cc:198] [23:26:00.385] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Aug 24, 2025 23:26:00.42 [6192:9872:0824/232600.418:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+Aug 24, 2025 23:26:58.66 [6192:3516:0824/232658.667:ERROR:components\device_event_log\device_event_log_impl.cc:198] [23:26:58.667] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+Aug 24, 2025 23:29:15.78 [6192:9872:0824/232915.785:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+Aug 24, 2025 23:41:22.45 [6192:9872:0824/234122.316:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -7
+Aug 25, 2025 24:29:15.93 [6192:9872:0825/002915.934:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -105
+
+Aug 25, 2025 10:37:29.06 NEW SESSION
+Aug 25, 2025 10:37:29.08 [2148:5288:0825/103729.058:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 25, 2025 10:37:29.34 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+Aug 25, 2025 10:37:29.34 I0000 00:00:1756098449.343416   25800 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+Aug 25, 2025 10:37:30.08 Created TensorFlow Lite XNNPACK delegate for CPU.
+Aug 25, 2025 10:37:30.12 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Aug 25, 2025 10:37:53.15 [2148:5288:0825/103753.155:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 25, 2025 10:38:45.97 [2148:5288:0825/103845.978:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 25, 2025 10:40:13.69 [2148:5288:0825/104013.698:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 25, 2025 10:43:53.87 [2148:5288:0825/104353.873:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 25, 2025 11:06:05.28 [2148:5288:0825/110605.280:ERROR:google_apis\gcm\engine\registration_request.cc:274] Registration URL fetching failed.
+Aug 25, 2025 11:32:06.43 [2148:23956:0825/113206.438:ERROR:components\device_event_log\device_event_log_impl.cc:198] [11:32:06.438] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
